@@ -2,8 +2,10 @@
 
 This is a small repository I created for the first practice assignment of ST-2195-03 Programming for Data Science. In short, it's about learning how to use GitHub, R Studio, Spyder, Jupyter, and R Markdown.
 
-Practice assignment 1
+## Practice assignment 1
+
 Create a GitHub repository called “st2195_assignment_1” that includes:
+
 1. a README.md file with a short markdown description of this assignment [1 point]
 2. a folder called “r” with a R-studio project containing an R script that prints all
 integers between 1 and 10 (including 1 and 10) to screen
